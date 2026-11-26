@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rozimi Games</title>
+<meta name="description" content="Rozimi Games : ROZIMI MULTI 2D et ROZIMI MULTI 3D, jeux de combat entre amis en Wi-Fi, sans Internet. Téléchargement Android, guide, mises à jour.">
+<link rel="icon" href="img/icone.png">
+<meta property="og:title" content="Rozimi Games">
+<meta property="og:description" content="12 combattants, une seule victoire ! Jeux de combat entre amis, sans Internet.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&family=Open+Sans:wght@400;600;700&family=Russo+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#accueil"><img src="img/icone.png" alt="">ROZIMI GAMES</a>
+    <nav class="nav" aria-label="Menu">
+      <a href="#jeux" data-t="nav_games">Les jeux</a>
+      <a href="#jeu-2d">2D</a>
+      <a href="#jeu-3d">3D</a>
+      <a href="#installer" data-t="nav_install">Installer</a>
+      <a href="#testeurs" data-t="nav_testers">Testeurs</a>
+      <a href="#faq" data-t="nav_faq">Questions</a>
+      <a href="confidentialite.html" data-t="nav_privacy">Confidentialité</a>
+    </nav>
+    <div class="langs" role="group" aria-label="Langue">
+      <button type="button" id="lang-fr" data-lang="fr" aria-pressed="true">FR</button>
+      <button type="button" id="lang-en" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" id="lang-ar" data-lang="ar" aria-pressed="false">عربي</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="accueil">
+  <img src="img/hero.jpg" alt="ROZIMI MULTI : soldat au jetpack devant une base en feu">
+</section>
+<section class="band intro">
+  <div class="wrap introgrid">
+  <div>
+    <h1>ROZIMI GAMES</h1>
+    <p data-t="hero_p">Des jeux de combat à jouer entre amis, sans Internet : un téléphone crée la salle, les autres la rejoignent par le Wi-Fi. 12 combattants, une seule victoire !</p>
+    <div class="cta">
+      <a class="btn fire" href="#jeu-2d" data-t="hero_2d">Découvrir la 2D</a>
+      <a class="btn sky" href="#jeu-3d" data-t="hero_3d">Découvrir la 3D</a>
+      <a class="btn ghost" href="#installer" data-t="hero_install">Comment installer</a>
+    </div>
+  </div>
+  <ul class="facts" data-t="facts">
+    <li><b>12</b><span>joueurs par salle</span></li>
+    <li><b>0</b><span>publicité, 0 achat</span></li>
+    <li><b>2D + 3D</b><span>deux jeux gratuits</span></li>
+    <li><b>Wi-Fi</b><span>sans Internet</span></li>
+  </ul>
+  </div>
+</section>
+
+<section class="band" id="jeux">
+  <div class="wrap">
+    <h2 data-t="games_h">Deux jeux, un même esprit</h2>
+    <p class="lead" data-t="games_p">Les deux jeux sont gratuits, sans publicité et sans compte. Ils s'installent l'un à côté de l'autre sur le même téléphone. Choisis la vue de côté rapide de la 2D ou la caméra derrière l'épaule de la 3D.</p>
+    <div class="games">
+      <article class="game d2">
+        <div class="shot"><img src="img/2d-desert.jpg" alt="ROZIMI MULTI 2D, partie dans le désert"><span class="badge">2D</span></div>
+        <div class="body">
+          <h3>ROZIMI MULTI</h3>
+          <p data-t="card2d_p">Vue de côté, jetpack, plateformes, trous et montagnes. Rapide à prendre en main, nerveux à maîtriser.</p>
+          <p class="meta" id="meta-2d"></p>
+          <div class="cta">
+            <a class="btn fire dl-btn" data-game="2d" href="#jeu-2d" data-t="download">Télécharger</a>
+            <a class="btn ghost small" href="#jeu-2d" data-t="see_game">Voir le jeu</a>
+          </div>
+        </div>
+      </article>
+      <article class="game d3">
+        <div class="shot"><img src="img/3d-ville-toit.jpg" alt="ROZIMI MULTI 3D, toit de la Ville moderne"><span class="badge">3D</span></div>
+        <div class="body">
+          <h3>ROZIMI MULTI 3D</h3>
+          <p data-t="card3d_p">Caméra derrière l'épaule, 4 cartes en 3D, graphismes réalistes : ombres, lumière, impacts et explosions.</p>
+          <p class="meta" id="meta-3d"></p>
+          <div class="cta">
+            <a class="btn sky dl-btn" data-game="3d" href="#jeu-3d" data-t="download">Télécharger</a>
+            <a class="btn ghost small" href="#jeu-3d" data-t="see_game">Voir le jeu</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 2D ======================= -->
+<section class="band alt" id="jeu-2d">
+  <div class="wrap">
+    <div class="gamehead"><span class="badge" style="background:var(--fire)">2D</span><h2>ROZIMI MULTI</h2></div>
+    <p class="lead" data-t="g2_lead">Le jeu d'origine : un combat en vue de côté où l'on court, saute, vole au jetpack et tire dans toutes les directions, sur des cartes pleines de plateformes, de trous et de montagnes.</p>
+    <div class="gallery" id="gal-2d" tabindex="0" aria-label="Captures ROZIMI MULTI 2D">
+      <figure><img src="img/2d-foret.jpg" alt="" loading="lazy"><figcaption data-t="c_2d_forest">Combat en forêt, laser de visée</figcaption></figure>
+      <figure><img src="img/2d-desert.jpg" alt="" loading="lazy"><figcaption data-t="c_2d_desert">Le Désert, avec les noms des combattants</figcaption></figure>
+      <figure><img src="img/commun-commencer.jpg" alt="" loading="lazy"><figcaption data-t="c_start">Solo, entraînement ou salle entre amis</figcaption></figure>
+      <figure><img src="img/commun-arsenal.jpg" alt="" loading="lazy"><figcaption data-t="c_arsenal">L'arsenal : choisis tes 3 armes</figcaption></figure>
+      <figure><img src="img/commun-personnalisation.jpg" alt="" loading="lazy"><figcaption data-t="c_custom">Nom, couleur de peau et tenue</figcaption></figure>
+      <figure><img src="img/2d-boutons.jpg" alt="" loading="lazy"><figcaption data-t="c_buttons">Place et taille de chaque bouton</figcaption></figure>
+      <figure><img src="img/2d-reglages.jpg" alt="" loading="lazy"><figcaption data-t="c_settings">Son et commandes tactiles</figcaption></figure>
+      <figure><img src="img/commun-parametres.jpg" alt="" loading="lazy"><figcaption data-t="c_params">Le menu Paramètres</figcaption></figure>
+      <figure><img src="img/commun-arabe.jpg" alt="" loading="lazy"><figcaption data-t="c_arabic">Aussi en arabe et en anglais</figcaption></figure>
+    </div>
+    <div class="galnav"><button type="button" data-gal="gal-2d" data-dir="-1" aria-label="Précédent">‹</button><button type="button" data-gal="gal-2d" data-dir="1" aria-label="Suivant">›</button></div>
+
+    <div class="cols">
+      <div class="panel">
+        <h3 data-t="inside_h">Ce que tu y trouves</h3>
+        <ul data-t="g2_inside">
+          <li>19 armes : pistolets, fusils, pompe, sniper, lasers, lance-roquettes, minigun…</li>
+          <li>Grenades et bombes pièges</li>
+          <li>Caisses à outils (canon rail) et barrages</li>
+          <li>5 cartes avec trous, montagnes et plateformes</li>
+          <li>Solo contre des bots (4 niveaux, dont Débutant) et entraînement</li>
+          <li>Salle Wi-Fi jusqu'à 12 joueurs, durée de 1 à 30 minutes</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3 data-t="howto_h">Comment jouer</h3>
+        <dl class="keys" data-t="g2_keys">
+          <dt>Joystick gauche</dt><dd>se déplacer</dd>
+          <dt>Joystick droit</dt><dd>viser ; pousser à fond pour tirer</dd>
+          <dt>Double flèche</dt><dd>sauter, garder appuyé pour le jetpack</dd>
+          <dt>Grenade, bombe</dt><dd>lancer ou poser</dd>
+          <dt>Icône d'arme</dt><dd>changer d'arme</dd>
+          <dt>Caméra, laser</dt><dd>zoom et laser de visée</dd>
+        </dl>
+      </div>
+      <div class="panel">
+        <h3 data-t="updates_h">Mises à jour</h3>
+        <ul class="changes" id="changes-2d"></ul>
+      </div>
+    </div>
+    <div class="dl" id="dl-2d">
+      <p class="meta" id="dlmeta-2d"></p>
+      <a class="btn fire dl-btn" data-game="2d" href="#installer" data-t="download_apk">Télécharger l'APK</a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 3D ======================= -->
+<section class="band" id="jeu-3d">
+  <div class="wrap">
+    <div class="gamehead"><span class="badge" style="background:var(--sky)">3D</span><h2>ROZIMI MULTI 3D</h2></div>
+    <p class="lead" data-t="g3_lead">Le même combat, en vraie 3D : caméra derrière l'épaule, toits à conquérir au jetpack, parkings à étages, rues et hangars. Ombres, lumière du soleil, impacts de balles et explosions rendent chaque partie vivante.</p>
+    <div class="gallery" id="gal-3d" tabindex="0" aria-label="Captures ROZIMI MULTI 3D">
+      <figure><img src="img/3d-ville-toit.jpg" alt="" loading="lazy"><figcaption data-t="c_3d_roof">Ville moderne : sur un toit, vue sur les rues</figcaption></figure>
+      <figure><img src="img/3d-place.jpg" alt="" loading="lazy"><figcaption data-t="c_3d_plaza">La place centrale et sa fontaine</figcaption></figure>
+      <figure><img src="img/3d-carrefour.jpg" alt="" loading="lazy"><figcaption data-t="c_3d_cross">Carrefour, passages piétons et parking à étages</figcaption></figure>
+      <figure><img src="img/3d-hangar-ennemi.jpg" alt="" loading="lazy"><figcaption data-t="c_3d_hangar">Base militaire : ennemi en vue dans le hangar</figcaption></figure>
+      <figure><img src="img/3d-hangar.jpg" alt="" loading="lazy"><figcaption data-t="c_3d_cover">À couvert contre la tôle</figcaption></figure>
+      <figure><img src="img/3d-base.jpg" alt="" loading="lazy"><figcaption data-t="c_3d_base">La base militaire et sa tour</figcaption></figure>
+      <figure><img src="img/commun-commencer.jpg" alt="" loading="lazy"><figcaption data-t="c_start">Solo, entraînement ou salle entre amis</figcaption></figure>
+      <figure><img src="img/commun-arsenal.jpg" alt="" loading="lazy"><figcaption data-t="c_arsenal">L'arsenal : choisis tes 3 armes</figcaption></figure>
+      <figure><img src="img/commun-personnalisation.jpg" alt="" loading="lazy"><figcaption data-t="c_custom">Nom, couleur de peau et tenue</figcaption></figure>
+      <figure><img src="img/3d-boutons.jpg" alt="" loading="lazy"><figcaption data-t="c_buttons">Place et taille de chaque bouton</figcaption></figure>
+      <figure><img src="img/3d-reglages.jpg" alt="" loading="lazy"><figcaption data-t="c_3d_settings">Graphismes réalistes ou mode performance</figcaption></figure>
+      <figure><img src="img/commun-parametres.jpg" alt="" loading="lazy"><figcaption data-t="c_params">Le menu Paramètres</figcaption></figure>
+    </div>
+    <div class="galnav"><button type="button" data-gal="gal-3d" data-dir="-1" aria-label="Précédent">‹</button><button type="button" data-gal="gal-3d" data-dir="1" aria-label="Suivant">›</button></div>
+
+    <div class="cols">
+      <div class="panel">
+        <h3 data-t="inside_h">Ce que tu y trouves</h3>
+        <ul data-t="g3_inside">
+          <li>4 cartes : Base militaire, Ville en ruines, Désert, Ville moderne</li>
+          <li>19 armes, grenades et bombes à gaz</li>
+          <li>Jetpack, saut, position accroupie, zoom 1×, 2× et 4×</li>
+          <li>Bonus sur la carte : soins, gaz, trousse 160</li>
+          <li>Solo contre des bots (4 niveaux) et entraînement</li>
+          <li>Salle Wi-Fi jusqu'à 12 joueurs, on peut rejoindre en cours de partie</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3 data-t="howto_h">Comment jouer</h3>
+        <dl class="keys" data-t="g3_keys">
+          <dt>Joystick gauche</dt><dd>se déplacer</dd>
+          <dt>Glisser à droite</dt><dd>tourner la caméra et viser</dd>
+          <dt>Cible rouge</dt><dd>tirer (on peut viser en glissant dessus)</dd>
+          <dt>Double flèche ↑</dt><dd>sauter, garder appuyé pour le jetpack</dd>
+          <dt>Double flèche ↓</dt><dd>s'accroupir : moins visible, plus précis</dd>
+          <dt>Autres boutons</dt><dd>recharger, grenade, gaz, changer d'arme</dd>
+        </dl>
+      </div>
+      <div class="panel">
+        <h3 data-t="updates_h">Mises à jour</h3>
+        <ul class="changes" id="changes-3d"></ul>
+      </div>
+    </div>
+    <div class="dl" id="dl-3d">
+      <p class="meta" id="dlmeta-3d"></p>
+      <a class="btn sky dl-btn" data-game="3d" href="#installer" data-t="download_apk">Télécharger l'APK</a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= À PLUSIEURS ======================= -->
+<section class="band alt" id="plusieurs">
+  <div class="wrap">
+    <div>
+      <h2 data-t="multi_h">Jouer à plusieurs, sans Internet</h2>
+      <ol class="steps" data-t="multi_steps">
+        <li><b>Même réseau</b><span>Tout le monde se connecte au même Wi-Fi, ou au partage de connexion d'un des téléphones. Aucune donnée Internet n'est utilisée pendant la partie.</span></li>
+        <li><b>Un joueur crée la salle</b><span>COMMENCER → CRÉER UNE SALLE. Il choisit la carte, la durée et si l'on peut rejoindre en cours de partie.</span></li>
+        <li><b>Les autres la rejoignent</b><span>COMMENCER → REJOINDRE UNE SALLE. La salle apparaît toute seule ; sinon, tape l'adresse affichée chez l'hôte.</span></li>
+        <li><b>Chacun pour soi</b><span>1 élimination = 1 point, retour au combat après 3 secondes. À la fin du chrono, le meilleur score gagne.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= INSTALLER ======================= -->
+<section class="band" id="installer">
+  <div class="wrap">
+    <h2 data-t="inst_h">Installer un jeu sur ton téléphone</h2>
+    <p class="lead" data-t="inst_p">Les jeux ne sont pas encore sur Google Play : tu installes le fichier APK toi-même. Il faut Android 7.0 ou plus récent.</p>
+    <ol class="steps" data-t="inst_steps">
+      <li><b>Télécharge l'APK</b><span>Touche « Télécharger » sur la page du jeu. Le fichier arrive dans Téléchargements.</span></li>
+      <li><b>Ouvre le fichier</b><span>Dans l'application Fichiers (Mes fichiers chez Samsung), touche le fichier .apk.</span></li>
+      <li><b>Autorise l'installation</b><span>Android demande d'autoriser les « applications inconnues » pour cette application : accepte, puis reviens en arrière.</span></li>
+      <li><b>Play Protect</b><span>Si un avertissement apparaît, choisis « Plus de détails » puis « Installer quand même ». C'est normal pour un jeu qui ne vient pas encore du Play Store.</span></li>
+      <li><b>Samsung : Blocage automatique</b><span>Si rien ne se passe : Paramètres → Sécurité et confidentialité → Blocage automatique. Désactive-le le temps d'installer, puis réactive-le.</span></li>
+      <li><b>Mettre à jour</b><span>Télécharge la nouvelle version et installe-la par-dessus, sans désinstaller : tes réglages sont gardés.</span></li>
+    </ol>
+    <p class="note" data-t="inst_note">Quand un jeu arrivera sur Google Play, la version du Play Store ne pourra pas s'installer par-dessus celle du site. Il faudra désinstaller une fois la version du site.</p>
+  </div>
+</section>
+
+<!-- ======================= TESTEURS ======================= -->
+<section class="band alt" id="testeurs">
+  <div class="wrap split">
+    <div>
+      <h2 data-t="test_h">Deviens testeur avant Google Play</h2>
+      <p data-t="test_p1">Pour publier un jeu sur Google Play, il faut au moins 12 testeurs inscrits pendant 14 jours de suite. Les testeurs jouent avant tout le monde et aident à corriger les derniers défauts.</p>
+      <p data-t="test_p2">Envoie un e-mail avec ton adresse Gmail et le jeu qui t'intéresse (2D, 3D ou les deux). Tu recevras un lien d'inscription au test.</p>
+      <div class="cta">
+        <a class="btn fire mail-btn" href="mailto:issarozimahamt8@gmail.com?subject=Testeur%20ROZIMI%20MULTI" data-t="test_btn">Je veux être testeur</a>
+        <a class="btn" href="https://wa.me/qr/NDJ23P6D7QG2A1" rel="noopener" data-t="test_wa">Écrire sur WhatsApp</a>
+      </div>
+      <p class="meta" style="margin-top:12px"><span data-t="test_or">Ou écris à :</span> <span class="mail mail-text">issarozimahamt8@gmail.com</span></p>
+    </div>
+    <img src="img/commun-menu.jpg" alt="Écran d'accueil de ROZIMI MULTI">
+  </div>
+</section>
+
+<!-- ======================= FAQ ======================= -->
+<section class="band" id="faq">
+  <div class="wrap">
+    <h2 data-t="faq_h">Questions fréquentes</h2>
+    <div data-t="faq_list">
+      <details><summary>Les jeux sont-ils gratuits ?</summary><p>Oui, entièrement : pas d'achat, pas de publicité, pas de compte à créer.</p></details>
+      <details><summary>Faut-il Internet pour jouer ?</summary><p>Non. Le solo marche sans aucun réseau, et le jeu à plusieurs passe seulement par le Wi-Fi local ou le partage de connexion d'un téléphone. Les données mobiles ne sont pas utilisées.</p></details>
+      <details><summary>Peut-on jouer entre la 2D et la 3D ?</summary><p>Non : ce sont deux jeux différents. Tous les joueurs d'une salle doivent avoir le même jeu, dans la même version.</p></details>
+      <details><summary>La salle de mon ami n'apparaît pas</summary><p>Vérifiez que vous êtes sur le même Wi-Fi. Certains réseaux publics bloquent la communication entre téléphones : utilisez alors le partage de connexion d'un des téléphones. Vous pouvez aussi taper l'adresse affichée dans le salon de l'hôte.</p></details>
+      <details><summary>Le jeu saccade sur mon téléphone</summary><p>Dans PARAMÈTRES → RÉGLAGES, active le mode performance. En 3D, tu peux aussi désactiver « Graphismes réalistes ».</p></details>
+      <details><summary>« Version différente du jeu » en rejoignant une salle</summary><p>L'hôte et toi n'avez pas la même version. Installez tous les deux la dernière version depuis ce site.</p></details>
+      <details><summary>L'installation affiche « Application non installée »</summary><p>Une ancienne copie du jeu signée autrement est déjà sur le téléphone (par exemple une version d'essai). Désinstalle-la, puis installe de nouveau.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer class="band alt" id="contact">
+  <div class="wrap">
+    <div>
+      <b>ROZIMI GAMES</b> · <span data-t="foot_by">jeux créés par Issa Rozi Mahamat</span><br>
+      <span data-t="foot_contact">Contact :</span> <span class="mail mail-text">issarozimahamt8@gmail.com</span>
+    </div>
+    <div><span data-t="follow">Suis Rozimi Games :</span> <span class="social" id="social"></span></div>
+    <div><a href="confidentialite.html" data-t="nav_privacy">Confidentialité</a> · © 2026 Rozimi Games</div>
+  </div>
+</footer>
+
+<script src="i18n.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

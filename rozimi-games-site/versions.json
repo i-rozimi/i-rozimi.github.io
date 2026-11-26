@@ -1,0 +1,101 @@
+{
+  "_aide": "Seul fichier à modifier pour une nouvelle version : ajoute une entrée EN HAUT de \"versions\" (la plus récente d'abord). Le site affiche toujours la première comme version actuelle. Compte GitHub : i-rozimi.",
+  "github": "i-rozimi",
+  "contact": "issarozimahamt8@gmail.com",
+  "social": [
+    {
+      "name": "WhatsApp",
+      "url": "https://wa.me/qr/NDJ23P6D7QG2A1"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://www.tiktok.com/@i_rozimi"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/i_rozimi"
+    },
+    {
+      "name": "Snapchat",
+      "url": "https://www.snapchat.com/add/i_rozimi"
+    }
+  ],
+  "games": [
+    {
+      "id": "3d",
+      "name": "ROZIMI MULTI 3D",
+      "dim": "3D",
+      "package": "com.rozimi.multi3d",
+      "android": "7.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-26",
+          "size": "",
+          "apk": "https://github.com/i-rozimi/i-rozimi.github.io/releases/download/3d-v1.0.0/rozimi-multi-3d-1.0.0.apk",
+          "notes": {
+            "fr": [
+              "Première version publique",
+              "4 cartes : Base militaire, Ville en ruines, Désert, Ville moderne",
+              "Jeu à plusieurs en Wi-Fi jusqu'à 12 joueurs",
+              "Graphismes réalistes : ombres, lumière, impacts, explosions",
+              "Mode performance et réglage « Graphismes réalistes »"
+            ],
+            "en": [
+              "First public release",
+              "4 maps: Military Base, Ruined City, Desert, Modern City",
+              "Wi-Fi multiplayer, up to 12 players",
+              "Realistic graphics: shadows, lighting, impacts, explosions",
+              "Performance mode and a “Realistic graphics” setting"
+            ],
+            "ar": [
+              "أول إصدار للعموم",
+              "4 خرائط: القاعدة العسكرية، المدينة المدمّرة، الصحراء، المدينة الحديثة",
+              "اللعب الجماعي عبر الواي فاي حتى 12 لاعبًا",
+              "رسومات واقعية: ظلال وإضاءة وآثار الرصاص وانفجارات",
+              "وضع الأداء وخيار «رسومات واقعية»"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "2d",
+      "name": "ROZIMI MULTI",
+      "dim": "2D",
+      "package": "com.rozimi.multi",
+      "android": "7.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-26",
+          "size": "",
+          "apk": "https://github.com/i-rozimi/i-rozimi.github.io/releases/download/2d-v1.0.0/rozimi-multi-2d-1.0.0.apk",
+          "notes": {
+            "fr": [
+              "Première version publique",
+              "5 cartes avec trous, montagnes et plateformes",
+              "Jeu à plusieurs en Wi-Fi jusqu'à 12 joueurs",
+              "Solo contre des bots (4 niveaux) et entraînement",
+              "Boutons tactiles déplaçables, français, anglais et arabe"
+            ],
+            "en": [
+              "First public release",
+              "5 maps with pits, mountains and platforms",
+              "Wi-Fi multiplayer, up to 12 players",
+              "Solo against bots (4 levels) and training",
+              "Movable touch buttons, French, English and Arabic"
+            ],
+            "ar": [
+              "أول إصدار للعموم",
+              "5 خرائط فيها حفر وجبال ومنصات",
+              "اللعب الجماعي عبر الواي فاي حتى 12 لاعبًا",
+              "اللعب الفردي ضد الروبوتات (4 مستويات) والتدريب",
+              "أزرار لمس قابلة للتحريك، الفرنسية والإنجليزية والعربية"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
